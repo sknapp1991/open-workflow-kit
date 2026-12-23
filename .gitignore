@@ -1,0 +1,6 @@
+.claude/worktrees/
+*.local.*
+.env
+.env.*
+*.log
+!.env.example
