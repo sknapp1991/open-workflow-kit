@@ -4,6 +4,8 @@ Skills, templates and short essays for running Claude Code on real work: several
 
 It comes from one person and about a dozen Claude Code project sessions sharing one Windows PC. Claude wrote these files; the person whose PC it is set the rules they follow. Every "we did this" in here happened, including the mistakes. The rest is advice.
 
+![Read-only studies feed one plan. Builders each own their files and a worktree. Every branch passes the merge gate, worktrees are cleaned up safely, and the owner gets a report.](images/how-it-works.svg)
+
 ## Who it's for
 
 - You use Claude Code and one session is starting to feel like too few.

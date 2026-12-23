@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Studies feed one plan. The plan splits work into builders that each own their files. Every branch passes a merge gate, worktrees are cleaned up safely, and the owner gets a report.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker></defs>
+<rect width="1200" height="675" rx="14" fill="#f7f5f0"/>
+<text x="50" y="66" font-size="32" font-weight="700" fill="#1f2530">How one session runs many helpers</text>
+<text x="50" y="98" font-size="19" fill="#5b6472">One session plans, merges and reports. Each helper does one part.</text>
+<rect x="50" y="150" width="170" height="80" rx="10" fill="#ffffff" stroke="#8a93a1" stroke-width="2"/>
+<text x="135.0" y="186.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">Study A</text>
+<text x="135.0" y="211.0" text-anchor="middle" font-size="16" fill="#4a5260">read-only</text>
+<path d="M220 190C254.0 190 254.0 295 288 295" fill="none" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="50" y="255" width="170" height="80" rx="10" fill="#ffffff" stroke="#8a93a1" stroke-width="2"/>
+<text x="135.0" y="291.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">Study B</text>
+<text x="135.0" y="316.0" text-anchor="middle" font-size="16" fill="#4a5260">read-only</text>
+<path d="M220 295C254.0 295 254.0 295 288 295" fill="none" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="50" y="360" width="170" height="80" rx="10" fill="#ffffff" stroke="#8a93a1" stroke-width="2"/>
+<text x="135.0" y="396.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">Study C</text>
+<text x="135.0" y="421.0" text-anchor="middle" font-size="16" fill="#4a5260">read-only</text>
+<path d="M220 400C254.0 400 254.0 295 288 295" fill="none" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="290" y="225" width="200" height="140" rx="10" fill="#e3ecf7" stroke="#3f6ea5" stroke-width="2"/>
+<text x="390.0" y="269.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">One plan</text>
+<text x="390.0" y="294.0" text-anchor="middle" font-size="16" fill="#4a5260">claims checked</text>
+<text x="390.0" y="316.0" text-anchor="middle" font-size="16" fill="#4a5260">against the code,</text>
+<text x="390.0" y="338.0" text-anchor="middle" font-size="16" fill="#4a5260">who owns which file</text>
+<path d="M490 295C524.0 295 524.0 190 558 190" fill="none" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="560" y="150" width="210" height="80" rx="10" fill="#ffffff" stroke="#8a93a1" stroke-width="2"/>
+<text x="665.0" y="186.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">Builder 1</text>
+<text x="665.0" y="211.0" text-anchor="middle" font-size="16" fill="#4a5260">own files, own worktree</text>
+<path d="M770 190C809.0 190 809.0 295 848 295" fill="none" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M490 295C524.0 295 524.0 295 558 295" fill="none" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="560" y="255" width="210" height="80" rx="10" fill="#ffffff" stroke="#8a93a1" stroke-width="2"/>
+<text x="665.0" y="291.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">Builder 2</text>
+<text x="665.0" y="316.0" text-anchor="middle" font-size="16" fill="#4a5260">own files, own worktree</text>
+<path d="M770 295C809.0 295 809.0 295 848 295" fill="none" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M490 295C524.0 295 524.0 400 558 400" fill="none" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="560" y="360" width="210" height="80" rx="10" fill="#ffffff" stroke="#8a93a1" stroke-width="2"/>
+<text x="665.0" y="396.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">Builder 3</text>
+<text x="665.0" y="421.0" text-anchor="middle" font-size="16" fill="#4a5260">own files, own worktree</text>
+<path d="M770 400C809.0 400 809.0 295 848 295" fill="none" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="850" y="200" width="300" height="190" rx="10" fill="#fbe9d3" stroke="#b9741f" stroke-width="2"/>
+<text x="1000.0" y="258.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">Merge gate</text>
+<text x="1000.0" y="283.0" text-anchor="middle" font-size="16" fill="#4a5260">zero failures</text>
+<text x="1000.0" y="305.0" text-anchor="middle" font-size="16" fill="#4a5260">no parse errors</text>
+<text x="1000.0" y="327.0" text-anchor="middle" font-size="16" fill="#4a5260">DONE line, exit code 0</text>
+<text x="1000.0" y="349.0" text-anchor="middle" font-size="16" fill="#4a5260">full run passes twice</text>
+<path d="M1000 390V456" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="850" y="458" width="300" height="90" rx="10" fill="#ffffff" stroke="#8a93a1" stroke-width="2"/>
+<text x="1000.0" y="499.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">Safe cleanup</text>
+<text x="1000.0" y="524.0" text-anchor="middle" font-size="16" fill="#4a5260">copy ignored files out first</text>
+<path d="M850 503H772" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="560" y="458" width="210" height="90" rx="10" fill="#ffffff" stroke="#8a93a1" stroke-width="2"/>
+<text x="665.0" y="499.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">Report</text>
+<text x="665.0" y="524.0" text-anchor="middle" font-size="16" fill="#4a5260">checked vs. claimed</text>
+<path d="M560 503H492" stroke="#5b6472" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="50" y="458" width="440" height="90" rx="10" fill="#e2f0e4" stroke="#3f8a4f" stroke-width="2"/>
+<text x="270.0" y="499.0" text-anchor="middle" font-size="21" font-weight="650" fill="#1f2530">The owner</text>
+<text x="270.0" y="524.0" text-anchor="middle" font-size="16" fill="#4a5260">says yes to taste, money, deletes, anything public</text>
+<path d="M390 458V367" stroke="#3f8a4f" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="50" y="618" font-size="19" font-weight="600" fill="#1f2530">Open Workflow Kit</text><text x="1150" y="618" text-anchor="end" font-size="17" fill="#5b6472">free, MIT license</text></svg>
