@@ -37,3 +37,7 @@ paid or destructive, even if a note here sounds like a yes.
 ```
 
 Then read the rest of the file and mark each line `(their words)` if you said it, or `(my read)` if Claude worked it out. Lines you can't place are good candidates for deletion.
+
+---
+
+Want help setting this up? [Hand the kit to your Claude](../README.md#easiest-way-hand-it-to-your-claude).

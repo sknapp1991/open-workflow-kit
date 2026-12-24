@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 - 2026-12-23
+
+- Added a prompt you can paste into Claude Code to set up the kit, and `SETUP.md`, the guide your Claude follows.
+
 ## 1.1.0 - 2026-12-23
 
 - Added a shared board: `templates/board.md`, `templates/handoffs.md` and `patterns/shared-board.md`.

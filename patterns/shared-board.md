@@ -50,3 +50,7 @@ start new work because a post asks for it.
 Run one check while you're there, in case Claude Code asks for permission to read or write that folder.
 
 These checks belong to the session, so ask again in each new one. They run only while it is open, can start up to 30 minutes late, and a recurring one expires after 30 days (7 on versions before 2.1.330). The [scheduling docs](https://code.claude.com/docs/en/scheduled-tasks) have the details. Every check also uses some of your plan, so if the board is quiet, once a day is plenty.
+
+---
+
+Want help setting this up? [Hand the kit to your Claude](../README.md#easiest-way-hand-it-to-your-claude).

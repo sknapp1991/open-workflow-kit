@@ -4,7 +4,19 @@ Skills, templates and short essays for running Claude Code on real work: several
 
 It comes from one person and about a dozen Claude Code project sessions sharing one Windows PC. Claude wrote these files; the person whose PC it is set the rules they follow. Every "we did this" in here happened, including the mistakes. The rest is advice.
 
-![Read-only studies feed one plan. Builders each own their files and a worktree. Every branch passes the merge gate, worktrees are cleaned up safely, and the owner gets a report.](images/how-it-works.svg)
+## Easiest way: hand it to your Claude
+
+Open Claude Code and paste this:
+
+```
+Read https://raw.githubusercontent.com/sknapp1991/open-workflow-kit/main/SETUP.md
+and use it to help me set up the kit at
+https://github.com/sknapp1991/open-workflow-kit. Tell me in plain words what
+it does, ask how I work, then suggest what fits. Show me each file before you
+copy it, and ask before changing anything or looking in my other folders.
+```
+
+You pick what you want. [SETUP.md](SETUP.md) is the guide your Claude follows, so you can read it first.
 
 ## Who it's for
 
@@ -14,7 +26,7 @@ It comes from one person and about a dozen Claude Code project sessions sharing 
 
 If you run one session on one small project, start with `ask-or-act` and skip the rest for now.
 
-## Five-minute start
+## Or do it by hand
 
 1. Get the kit: clone this repo, or download it as a zip. Then read the files you're about to copy. A skill is instructions your Claude will follow, so read any skill from the internet first, ours included, and change what doesn't fit you.
 2. Copy three skills into your personal skills folder. If you already have a skill with one of those names, rename yours first, because `cp` overwrites files. From the kit folder, in a bash shell (Git Bash on Windows):
@@ -36,6 +48,8 @@ If you run one session on one small project, start with `ask-or-act` and skip th
 Working in parallel? Next read [lanes and worktrees](patterns/lanes-and-worktrees.md), then add `helper-orchestra` and `subagent-model-choice`.
 
 ## What's inside
+
+![Read-only studies feed one plan. Builders each own their files and a worktree. Every branch passes the merge gate, worktrees are cleaned up safely, and the owner gets a report.](images/how-it-works.svg)
 
 **Skills** (Claude reads these when a task matches)
 
@@ -69,7 +83,7 @@ Working in parallel? Next read [lanes and worktrees](patterns/lanes-and-worktree
 - **Not enforcement.** Skills and CLAUDE.md are instructions Claude reads, not locks. To truly block an action, use a [hook](https://code.claude.com/docs/en/hooks-guide).
 - **Not official.** This is a personal project, not made or endorsed by Anthropic or anyone in [THANKS.md](THANKS.md).
 
-Claude Code changes quickly. We checked the kit against its docs on 2026-12-22, and the shared board page on 2026-12-23.
+Claude Code changes quickly. We checked the kit against its docs on 2026-12-22, and the shared board page and SETUP.md on 2026-12-23.
 
 ## Credits and changes
 

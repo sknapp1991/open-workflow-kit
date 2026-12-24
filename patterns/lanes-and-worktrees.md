@@ -27,3 +27,7 @@ So: copy out what you need before any remove. The full checklist is in [helper-o
 Pick two tasks that share no files. Write one line for each saying which files it owns, using the [builder brief](../templates/builder-brief.md) if you like. Run them as two worktree helpers and merge one at a time.
 
 Before removing either worktree, run `git status --porcelain --ignored` inside it and read what you are about to lose. If you can't find two tasks that share no files, that is useful to know before starting five.
+
+---
+
+Want help setting this up? [Hand the kit to your Claude](../README.md#easiest-way-hand-it-to-your-claude).

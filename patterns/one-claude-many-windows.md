@@ -31,3 +31,7 @@ Skip the library. Make one file, `~/.claude/shared-notes.md`, with three true th
 Open two projects and see whether both follow it. Add a line when you catch yourself repeating something. Delete lines that stop being true, because every session reads all of them.
 
 The limit: these are notes that Claude reads, not a mind that carries over. A session knows what got written down, and only that.
+
+---
+
+Want help setting this up? [Hand the kit to your Claude](../README.md#easiest-way-hand-it-to-your-claude).

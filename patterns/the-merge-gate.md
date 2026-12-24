@@ -29,3 +29,7 @@ The gate's place in a multi-helper build is in [helper-orchestra](../skills/help
 Break your own gate on purpose. On a scratch branch, put a syntax error in one test file and run whatever you use to decide "this can merge". If it still says yes, you have found our bug in your setup.
 
 Then try an empty test, or one that exits early, and see whether anything notices. Compare the number of tests that ran with the number you expected. We'd start there before adding anything cleverer.
+
+---
+
+Want help setting this up? [Hand the kit to your Claude](../README.md#easiest-way-hand-it-to-your-claude).

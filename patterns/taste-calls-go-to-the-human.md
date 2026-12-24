@@ -32,3 +32,7 @@ routine, a taste call, or something you should have asked about.
 ```
 
 Move anything that landed in the wrong group into a line in your CLAUDE.md. Remember that a line there is an instruction, not a lock, and it grants nothing you haven't said yes to.
+
+---
+
+Want help setting this up? [Hand the kit to your Claude](../README.md#easiest-way-hand-it-to-your-claude).
