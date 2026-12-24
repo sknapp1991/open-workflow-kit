@@ -53,10 +53,11 @@ Working in parallel? Next read [lanes and worktrees](patterns/lanes-and-worktree
 
 **Agent:** [independent-reviewer](agents/independent-reviewer.md), a read-only reviewer.
 
-**Templates** (copy and fill in): [builder brief](templates/builder-brief.md), [study brief](templates/study-brief.md), [master plan](templates/master-plan.md), [session brief](templates/session-brief.md), [project CLAUDE.md](templates/project-CLAUDE.md), [memory index](templates/memory-index.md), [heavy jobs table](templates/heavy-jobs.md).
+**Templates** (copy and fill in): [builder brief](templates/builder-brief.md), [study brief](templates/study-brief.md), [master plan](templates/master-plan.md), [session brief](templates/session-brief.md), [project CLAUDE.md](templates/project-CLAUDE.md), [memory index](templates/memory-index.md), [heavy jobs table](templates/heavy-jobs.md), [shared board](templates/board.md), [handoffs](templates/handoffs.md).
 
 **Patterns** (one page each, for people)
 - [One Claude, many windows](patterns/one-claude-many-windows.md)
+- [A shared board](patterns/shared-board.md)
 - [Memory is not permission](patterns/memory-is-not-permission.md)
 - [Lanes and worktrees](patterns/lanes-and-worktrees.md)
 - [The merge gate](patterns/the-merge-gate.md)
@@ -68,7 +69,7 @@ Working in parallel? Next read [lanes and worktrees](patterns/lanes-and-worktree
 - **Not enforcement.** Skills and CLAUDE.md are instructions Claude reads, not locks. To truly block an action, use a [hook](https://code.claude.com/docs/en/hooks-guide).
 - **Not official.** This is a personal project, not made or endorsed by Anthropic or anyone in [THANKS.md](THANKS.md).
 
-Claude Code changes quickly. We checked the kit against its docs on 2026-12-22.
+Claude Code changes quickly. We checked the kit against its docs on 2026-12-22, and the shared board page on 2026-12-23.
 
 ## Credits and changes
 

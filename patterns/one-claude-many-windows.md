@@ -9,6 +9,7 @@ We don't try to make the sessions share a head. They share files.
 - **A short memory** that every session loads: who the owner is to work with, and what is going on. Claude Code's [memory docs](https://code.claude.com/docs/en/memory) cover CLAUDE.md and `@path` imports. We added [rules for who may write it](../skills/memory-rules/SKILL.md).
 - **A skill library** in one folder. At 48 skills, each has an owner session. Any session can add a dated lesson; bigger rewrites go through the owner session. See [writing a skill](../skills/writing-a-skill/SKILL.md).
 - **A way to move work.** When a side build outgrows its window, or a long session starts making simple mistakes, the old session writes a brief and a fresh one reads it. That is [spin-off-session](../skills/spin-off-session/SKILL.md).
+- **A board.** One file where sessions post a line and answer each other. See [a shared board](shared-board.md).
 - **A table for heavy work**, signed before starting anything big. See [shared PC, heavy jobs](../skills/shared-pc-heavy-jobs/SKILL.md).
 
 ## What went wrong
